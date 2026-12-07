@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T07:12:46+03:00",
+  "last_updated": "2026-12-07T09:00:03+03:00",
   "minecraft_version": "1.20.1",
   "forge_version": "47.2.17",
   "mods": [
@@ -757,6 +757,13 @@
       "filename": "ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar",
       "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar",
       "size": 76369,
+      "required": true
+    },
+    {
+      "name": "Rnr Fun Items",
+      "filename": "rnr_fun_items-1.2.8.jar",
+      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/rnr_fun_items-1.2.8.jar",
+      "size": 174726,
       "required": true
     },
     {
