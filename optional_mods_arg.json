@@ -10,12 +10,12 @@
       "required": false
     },
     {
-      "filename": "architects_toolbox-neoforge-1.0.0+mc1.21.1-neoforge21.1.77.jar",
+      "filename": "architects_toolbox-neoforge-2.0+mc1.21.1-neoforge.jar",
       "display_name": "Architects Measuring Tape",
       "description": "Визуальное пособие для построения различных фигур и путей. Позволяет легче измерять местность",
-      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/architects_toolbox-neoforge-1.0.0%2Bmc1.21.1-neoforge21.1.77.jar",
-      "size": 130555,
-      "hash": "96b27c27089be93ff825e64965225aed",
+      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/architects_toolbox-neoforge-2.0%2Bmc1.21.1-neoforge.jar",
+      "size": 206780,
+      "hash": "a548c72131b6d7cee0b6c8d08adb2089",
       "required": false
     },
     {
@@ -136,12 +136,12 @@
       "required": false
     },
     {
-      "filename": "DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
+      "filename": "DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar",
       "display_name": "Distanthorizons",
       "description": "Значительно увеличивает дальность прорисовки мира, отрисовывая дальние ландшафты в упрощённом виде (LOD). Позволяет видеть горизонт на сотни чанков без большой нагрузки на компьютер.",
-      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
-      "size": 28289212,
-      "hash": "578523767ee8cef71a9933a79126f67b",
+      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar",
+      "size": 31246038,
+      "hash": "70ae57a20e044fb7c46a4f9b67d16cbb",
       "required": false
     },
     {
@@ -163,12 +163,12 @@
       "required": false
     },
     {
-      "filename": "firstperson-neoforge-2.7.1-mc1.21.1.jar",
+      "filename": "firstperson-neoforge-2.7.3-mc1.21.1.jar",
       "display_name": "Firstperson 2.7.1 Mc1.21.1",
       "description": "Делает вид от первого лица более реалистичным: вы видите собственное тело — ноги, руки и туловище, — когда смотрите вниз. Добавляет погружение в игровой процесс.",
-      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/firstperson-neoforge-2.7.1-mc1.21.1.jar",
-      "size": 1609526,
-      "hash": "e4a0c627178d3effd8c8a9f4a9ba5bae",
+      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/firstperson-neoforge-2.7.3-mc1.21.1.jar",
+      "size": 1537453,
+      "hash": "45227ec0f07b258ee4aa1559706e0ec4",
       "required": false
     },
     {
@@ -190,12 +190,12 @@
       "required": false
     },
     {
-      "filename": "InventoryParticles-2.4.0+1.21.1+neoforge.jar",
+      "filename": "InventoryParticles-4.0.0+1.21.1+neoforge.jar",
       "display_name": "Inventoryparticles",
       "description": "Добавляет красивые анимированные частицы к предметам в инвентаре и других интерфейсах. Чисто визуальное украшение, не влияющее на геймплей. Необходимо MossyLib.",
-      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/InventoryParticles-2.4.0+1.21.1+neoforge.jar",
-      "size": 1640802,
-      "hash": "aa3051b567e7e4e7d9c84b9cfe0e85bf",
+      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/InventoryParticles-4.0.0%2B1.21.1%2Bneoforge.jar",
+      "size": 2051369,
+      "hash": "9e8d9ab16f2abfe67f9d44fc19955cc5",
       "required": false
     },
     {
@@ -226,12 +226,12 @@
       "required": false
     },
     {
-      "filename": "let-them-talk-1.0.1+1.21.1+neoforge.jar",
+      "filename": "let-them-talk-1.0.3+1.21.1+neoforge.jar",
       "display_name": "Let Them Talk (LTT)",
       "description": "Клиентский аддон для Plasmo Voice и Simple Voice Chat, который приглушает музыку и другие приложения, пока кто-то говорит.",
-      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/let-them-talk-1.0.1%2B1.21.1%2Bneoforge.jar",
-      "size": 393116,
-      "hash": "33855100585e334f3c2de32ef644a37f",
+      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/let-them-talk-1.0.3%2B1.21.1%2Bneoforge.jar",
+      "size": 400668,
+      "hash": "ef7eb6b9c34fa99354a4cac12346b06e",
       "required": false
     },
     {
@@ -241,6 +241,15 @@
       "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/LongerChatHistory-neoforge-1.7.jar",
       "size": 6094,
       "hash": "05875eeefef70ffe0e42e474a22943f8",
+      "required": false
+    },
+    {
+      "filename": "micfa-neoforge-1.21.1-1.0.0.jar",
+      "display_name": "Make it Compatible: Fresh Animations",
+      "description": "Обеспечьте совместимость: Fresh Animations содержит небольшие патчи, которые позволяют прикрепленным к игроку предметам из других модов следовать за моделью игрока. Fresh Animations: Player Extension анимирует с помощью Entity Model Features. Каждый патч активируется только при установке мода, который он исправляет, поэтому их можно безопасно использовать в любом сочетании. Патчи в этой сборке: - Overpacked x Fresh Animations: гигантский рюкзак Overpacked",
+      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/micfa-neoforge-1.21.1-1.0.0.jar",
+      "size": 78151,
+      "hash": "9f2b7dd3270d816b046a3c3ec2be7027",
       "required": false
     },
     {
@@ -262,12 +271,12 @@
       "required": false
     },
     {
-      "filename": "MossyLib-1.4.0+1.21.1+neoforge.jar",
+      "filename": "MossyLib-2.0.0+1.21.1+neoforge.jar",
       "display_name": "Mossylib",
       "description": "Вспомогательная библиотека, которая сама по себе ничего не добавляет в игру, но необходима для работы некоторых других модов (например, Inventory Particles). Устанавливается вместе с ними.",
-      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/MossyLib-1.4.0+1.21.1+neoforge.jar",
-      "size": 178375,
-      "hash": "d8ad60d336dd1f9fc77706f852a83cd6",
+      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/MossyLib-2.0.0%2B1.21.1%2Bneoforge.jar",
+      "size": 226215,
+      "hash": "9a24442fbb0b01f883562291c91f83c3",
       "required": false
     },
     {
@@ -289,21 +298,30 @@
       "required": false
     },
     {
-      "filename": "notenoughanimations-neoforge-1.12.3-mc1.21.1.jar",
+      "filename": "notenoughanimations-neoforge-1.12.7-mc1.21.1.jar",
       "display_name": "Notenoughanimations 1.12.3 Mc1.21.1",
       "description": "Добавляет множество плавных анимаций для персонажа: еда, питьё, стрельба из лука, лазание, плавание и другие действия становятся более живыми как от первого, так и от третьего лица.",
-      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/notenoughanimations-neoforge-1.12.3-mc1.21.1.jar",
-      "size": 1938281,
-      "hash": "943c6162c7e78df7eee9edbc7d1eceb1",
+      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/notenoughanimations-neoforge-1.12.7-mc1.21.1.jar",
+      "size": 1868196,
+      "hash": "3c069d484f9315fef55be1bd09904cea",
       "required": false
     },
     {
-      "filename": "punchy-2.8e-neoforge-1.21.1.jar",
+      "filename": "punchy-3.2b-neoforge-1.21.1.jar",
       "display_name": "Punchy!",
       "description": "Мод, добавляющий различные анимации от первого лица и видимые руки с предметами в них!",
-      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/punchy-2.8e-neoforge-1.21.1.jar",
-      "size": 1867182,
-      "hash": "5e3c80e94753566ff9e728a8af49aaf3",
+      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/punchy-3.2b-neoforge-1.21.1.jar",
+      "size": 4523878,
+      "hash": "d9ad4b729f2493042363be1aa74b167a",
+      "required": false
+    },
+    {
+      "filename": "reforgedplaymod-1.21.1-0.3.jar",
+      "display_name": "RePlay Mod",
+      "description": "Мод, который позволяет записывать, воспроизводить и делиться своими приключениями в Minecraft.",
+      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/reforgedplaymod-1.21.1-0.3.jar",
+      "size": 17406874,
+      "hash": "1b433ec3fd96136836127dc69c7eb54a",
       "required": false
     },
     {
@@ -352,12 +370,12 @@
       "required": false
     },
     {
-      "filename": "skinlayers3d-neoforge-1.11.1-mc1.21.1.jar",
+      "filename": "skinlayers3d-neoforge-1.11.4-mc1.21.1.jar",
       "display_name": "Skinlayers3D 1.11.1 Mc1.21.1",
       "description": "Делает второй слой скина (волосы, шляпы, одежду) объёмным и трёхмерным вместо плоского. Персонажи выглядят детальнее и реалистичнее.",
-      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/skinlayers3d-neoforge-1.11.1-mc1.21.1.jar",
-      "size": 1974380,
-      "hash": "d8640bfde4a3591868175c38c6ef36ec",
+      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar",
+      "size": 1905514,
+      "hash": "76f99ddc2ea92e8c67f6338ee922d6a0",
       "required": false
     },
     {
@@ -370,12 +388,12 @@
       "required": false
     },
     {
-      "filename": "spatial-gui-1.7.2+1.21.1-neoforge.jar",
+      "filename": "spatial-gui-1.13.2+1.21.1-neoforge.jar",
       "display_name": "Spatial GUI",
       "description": "Клиентский мод, который отображает экраны инвентаря и контейнеров в виде трехмерной плоскости.",
-      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/spatial-gui-1.7.2%2B1.21.1-neoforge.jar",
-      "size": 251869,
-      "hash": "b939ed72d781bf9901638ca6f1564746",
+      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/spatial-gui-1.13.2%2B1.21.1-neoforge.jar",
+      "size": 307510,
+      "hash": "06f09ecbbdbcacb5de8f39c1c6b27318",
       "required": false
     },
     {
@@ -424,14 +442,14 @@
       "required": false
     },
     {
-      "filename": "zakoopt-2.0.3+1.21.1-neoforge.jar",
+      "filename": "zakoopt-2.1.9+1.21.1-neoforge.jar",
       "display_name": "ZakoOpt",
       "description": "Оптимизация на стороне клиента для частой смены появления мобов, фарма мобов и работы с толпами сущностей. Работает с Sodium и без него, с Iris, VulkanMod и Lunar Client.",
-      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/zakoopt-2.0.3%2B1.21.1-neoforge.jar",
-      "size": 581002,
-      "hash": "d596267737a4aeffc1a9f37468e79a8e",
+      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/zakoopt-2.1.9%2B1.21.1-neoforge.jar",
+      "size": 635882,
+      "hash": "bc8fa1551a24b360349168397aaf9a62",
       "required": false
     }
   ],
-  "last_updated": "2026-11-26T11:41:43+03:00"
+  "last_updated": "2026-12-07T07:16:02+03:00"
 }
