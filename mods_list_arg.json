@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T09:00:03+03:00",
+  "last_updated": "2026-12-12T09:13:27+00:00",
   "minecraft_version": "1.20.1",
   "forge_version": "47.2.17",
   "mods": [
@@ -761,9 +761,9 @@
     },
     {
       "name": "Rnr Fun Items",
-      "filename": "rnr_fun_items-1.2.8.jar",
-      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/rnr_fun_items-1.2.8.jar",
-      "size": 174726,
+      "filename": "rnr_fun_items-1.2.9.jar",
+      "download_url": "https://github.com/Carpincho3/rnr-fun-items/releases/download/v1.2.9/rnr_fun_items-1.2.9.jar",
+      "size": 180303,
       "required": true
     },
     {
