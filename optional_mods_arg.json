@@ -109,6 +109,15 @@
       "required": false
     },
     {
+      "filename": "coolrain-1.21.1-NeoForge-1.0.2.jar",
+      "display_name": "Cool Rain Reforged",
+      "description": "Создает фоновые звуки для определенных блоков во время дождя. Нужен для Sable Cool Rain",
+      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/coolrain-1.21.1-NeoForge-1.0.2.jar",
+      "size": 4151295,
+      "hash": "34183b33ab8f55f9840a94b340c48f75",
+      "required": false
+    },
+    {
       "filename": "createbetterfps-1.21.1-1.1.5.jar",
       "display_name": "Createbetterfps",
       "description": "Оптимизация Create логики при использовании шейдеров. Рекомендуется, если играете с шейдерами.",
@@ -325,6 +334,15 @@
       "required": false
     },
     {
+      "filename": "Resourcify (1.21.1-neoforge)-1.8.8.jar",
+      "display_name": "Resourcify",
+      "description": "In-game resource pack, data pack and shader browser and updater.",
+      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/Resourcify.1.21.1-neoforge.-1.8.8.jar",
+      "size": 2978311,
+      "hash": "b2ba975f7f90b964a77bb07333ba381a",
+      "required": false
+    },
+    {
       "filename": "rrls-5.0.11+mc1.21.1-forge.jar",
       "display_name": "Rrls",
       "description": "Позволяет подгружать ресурспак сервера в фоне (может при начальной загрузке сломать на время отображение главного меню)",
@@ -451,5 +469,5 @@
       "required": false
     }
   ],
-  "last_updated": "2026-12-07T07:16:02+03:00"
+  "last_updated": "2026-12-12T04:24:36+03:00"
 }
