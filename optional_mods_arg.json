@@ -190,6 +190,15 @@
       "required": false
     },
     {
+      "filename": "hemodynamics-1.1.0-1.21.1-neoforge.jar",
+      "display_name": "Hemodynamics",
+      "description": "More-or-less realistic blood physics. Splatters, drops and more. \r\nДобавляет реалистичную кровь от ударов",
+      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/hemodynamics-1.1.0-1.21.1-neoforge.jar",
+      "size": 846722,
+      "hash": "e7e5a6e84fa3e6786837a5a141fe1d57",
+      "required": false
+    },
+    {
       "filename": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
       "display_name": "ImmediatelyFast",
       "description": "Необходим для ZakoOpt. Speed up immediate mode rendering in Minecraft.",
@@ -478,5 +487,5 @@
       "required": false
     }
   ],
-  "last_updated": "2026-12-14T08:02:20+03:00"
+  "last_updated": "2026-12-17T15:53:44+03:00"
 }
