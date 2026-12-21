@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T07:46:53+03:00",
+  "last_updated": "2026-12-21T08:03:40+03:00",
   "minecraft_version": "1.20.1",
   "forge_version": "47.2.17",
   "mods": [
@@ -614,9 +614,9 @@
     },
     {
       "name": "Let It Walk",
-      "filename": "let_it_walk-1.0.0.jar",
-      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/let_it_walk-1.0.0.jar",
-      "size": 1177338,
+      "filename": "let_it_walk-0.1.5.jar",
+      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/let_it_walk-0.1.5.jar",
+      "size": 730661,
       "required": true
     },
     {
