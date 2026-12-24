@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-24T18:06:10+03:00",
+  "last_updated": "2026-12-24T20:32:28+03:00",
   "minecraft_version": "1.21.1",
   "forge_version": "21.1.252",
   "mods": [
     {
-      "name": "Dobbymod",
-      "filename": "dobbymod-1.0.0.4.jar",
-      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/dobbymod-1.0.0.4.jar",
-      "size": 16553,
+      "name": "Dobbymod Paper",
+      "filename": "dobbymod-paper-1.0.0.5.jar",
+      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/dobbymod-paper-1.0.0.5.jar",
+      "size": 17528,
       "required": true
     },
     {
