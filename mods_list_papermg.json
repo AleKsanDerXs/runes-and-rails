@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T20:32:28+03:00",
+  "last_updated": "2026-12-24T20:35:19+03:00",
   "minecraft_version": "1.21.1",
   "forge_version": "21.1.252",
   "mods": [
@@ -8,13 +8,6 @@
       "filename": "dobbymod-paper-1.0.0.5.jar",
       "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/dobbymod-paper-1.0.0.5.jar",
       "size": 17528,
-      "required": true
-    },
-    {
-      "name": "Rnr Login",
-      "filename": "RNR-Login-1.0.0.jar",
-      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/RNR-Login-1.0.0.jar",
-      "size": 6357,
       "required": true
     },
     {
