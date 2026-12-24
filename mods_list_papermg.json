@@ -1,8 +1,15 @@
 {
-  "last_updated": "2026-12-24T17:27:40+03:00",
+  "last_updated": "2026-12-24T18:06:10+03:00",
   "minecraft_version": "1.21.1",
   "forge_version": "21.1.252",
   "mods": [
+    {
+      "name": "Dobbymod",
+      "filename": "dobbymod-1.0.0.4.jar",
+      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/dobbymod-1.0.0.4.jar",
+      "size": 16553,
+      "required": true
+    },
     {
       "name": "Rnr Login",
       "filename": "RNR-Login-1.0.0.jar",
