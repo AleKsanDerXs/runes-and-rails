@@ -1,6 +1,26 @@
 {
   "version": "1.0.0",
-  "last_updated": null,
+  "last_updated": "2026-12-24T17:53:23.4173836+00:00",
   "description": "Конфигурация файлов для модпака",
-  "config_paths": []
+  "config_paths": [
+    {
+      "id": "rnr_paper_login",
+      "base_path": "config",
+      "type": "specific_files",
+      "strict_mode": false,
+      "description": "RNR Paper login address",
+      "files": [
+        {
+          "relative_path": "rnr-login-server.txt",
+          "size": 20,
+          "hash": "9f1c5cd6822d2d8959c1f9abcf89f247",
+          "required": true,
+          "ignore_size": false,
+          "ignore_hash": false,
+          "description": "",
+          "download_url": "https://raw.githubusercontent.com/AleKsanDerXs/runes-and-rails/main/files_papermg/config/rnr-login-server.txt"
+        }
+      ]
+    }
+  ]
 }
