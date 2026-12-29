@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T19:34:06+03:00",
+  "last_updated": "2026-12-29T20:43:10+03:00",
   "minecraft_version": "1.20.1",
   "forge_version": "47.2.17",
   "mods": [
@@ -572,9 +572,9 @@
     },
     {
       "name": "Itemskins",
-      "filename": "itemskins-0.2.3.jar",
-      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/itemskins-0.2.3.jar",
-      "size": 160788,
+      "filename": "itemskins-0.2.4.jar",
+      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/itemskins-0.2.4.jar",
+      "size": 167718,
       "required": true
     },
     {
