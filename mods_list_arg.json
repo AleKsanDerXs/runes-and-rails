@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T16:18:15+03:00",
+  "last_updated": "2026-12-29T06:20:30+03:00",
   "minecraft_version": "1.20.1",
   "forge_version": "47.2.17",
   "mods": [
@@ -327,9 +327,9 @@
     },
     {
       "name": "Crystalmod",
-      "filename": "crystalmod-1.6.0.jar",
-      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/crystalmod-1.6.0.jar",
-      "size": 253708,
+      "filename": "crystalmod-1.8.0.jar",
+      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/crystalmod-1.8.0.jar",
+      "size": 233450,
       "required": true
     },
     {
