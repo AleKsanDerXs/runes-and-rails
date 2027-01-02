@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T10:30:24+03:00",
+  "last_updated": "2027-01-02T13:04:24+03:00",
   "minecraft_version": "1.20.1",
   "forge_version": "47.2.17",
   "mods": [
@@ -103,9 +103,9 @@
     },
     {
       "name": "Chatmod",
-      "filename": "chatmod-1.3.3.jar",
-      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/chatmod-1.3.3.jar",
-      "size": 43314,
+      "filename": "chatmod-2.2.1.jar",
+      "download_url": "https://github.com/AleKsanDerXs/runes-and-rails/releases/download/Mods/chatmod-2.2.1.jar",
+      "size": 555152,
       "required": true
     },
     {
